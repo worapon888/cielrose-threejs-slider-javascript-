@@ -1,0 +1,32 @@
+{
+  "name": "codegrid-cielrose-threejs-slider-javascript",
+  "version": "1.0.0",
+  "description": "3D slider experiment built with Three.js, GSAP, and Vite.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "node ./node_modules/vite/bin/vite.js build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "vite",
+    "threejs",
+    "gsap",
+    "3d-slider",
+    "frontend",
+    "animation",
+    "codegrid"
+  ],
+  "author": "Worapon Jintajirakul",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "vite": "^7.1.10"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "three": "^0.175.0"
+  }
+}
